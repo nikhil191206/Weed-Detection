@@ -1,0 +1,31 @@
+# --- Datasets (huge, not source) ---
+dataset/
+runs/
+
+# --- Duplicate source assets (canonical copies live in weedsense_app/assets/) ---
+/3d/
+
+# --- Model weights & exports (large binaries, regenerate via model/*.py) ---
+*.pt
+*.onnx
+*.tflite
+
+# --- Python ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- Empty/junk scratch files ---
+preprocessing/todlt.txt
+preprocessing/todlt copy.txt
+
+# --- Redundant archive (already extracted into weedsense_app/assets/fonts/) ---
+/ranade.zip
+
+# --- Local tool state ---
+/.claude/
+

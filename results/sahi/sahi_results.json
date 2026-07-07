@@ -1,0 +1,16 @@
+{
+  "evaluation_set": "Small weeds only (box area < 5% of image)",
+  "images_evaluated": 286,
+  "standard_inference": {
+    "mAP50": 0.5516,
+    "avg_inference_ms": 128.5
+  },
+  "sahi_inference": {
+    "mAP50": 0.2487,
+    "avg_inference_ms": 1041.9,
+    "slice_size": "320x320",
+    "overlap": "20%",
+    "postprocess": "NMM"
+  },
+  "improvement_percent": -30.3
+}

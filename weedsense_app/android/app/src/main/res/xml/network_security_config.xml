@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  model_viewer_plus serves the GLB asset from a local loopback HTTP server
+  to the embedded WebView. Android blocks cleartext (non-HTTPS) traffic by
+  default since API 28 — this scopes the exception to localhost only.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">127.0.0.1</domain>
+        <domain includeSubdomains="true">localhost</domain>
+    </domain-config>
+</network-security-config>

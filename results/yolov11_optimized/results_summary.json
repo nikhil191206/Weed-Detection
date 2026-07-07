@@ -1,0 +1,23 @@
+{
+  "model": "YOLOv11s optimized",
+  "mAP50": 0.4292,
+  "mAP50_95": 0.4113,
+  "precision": 0.4068,
+  "recall": 0.4242,
+  "f1": 0.4153,
+  "train_time_mins": 1755.8,
+  "config": {
+    "model": "yolo11s",
+    "epochs": 250,
+    "imgsz": 640,
+    "batch": 8,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "lrf": 0.005,
+    "patience": 75,
+    "mixup": 0.15,
+    "copy_paste": 0.1,
+    "close_mosaic": 20
+  },
+  "dataset": "augmented 14,247 images, balanced classes"
+}
